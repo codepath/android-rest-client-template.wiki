@@ -1,1 +1,1 @@
-[OAuth Callback issues]
+See [README.md](https://github.com/codepath/android-rest-client-template/blob/master/README.md) for most of the setup information.
